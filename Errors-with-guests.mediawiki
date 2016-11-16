@@ -1,3 +1,5 @@
+=Error list=
+==Attempted double use of PCI Address==
 We detected this problem when we're cloning a preparing base from one guest. 
 
 Error Message output:
@@ -11,5 +13,3 @@ In xml definition file from guest you have to search '''multifunction='on' ''' a
     </controller>
 
 Multifunction PCI devices are recommended for static device configuration only.
-
-[[Category:Guests]]
