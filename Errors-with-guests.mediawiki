@@ -3,7 +3,7 @@ We detected this problem when we're cloning a preparing base from one guest.
 Error Message output:
  Sorry <user>. libvirt error code: 27, message: XML error: Attempted double use of PCI Address 0000:00:08.7 (may need "multifunction='on'" for device on function 0)
 
-In xml definition file from guest you have to search '''multifunction='on' ''' remove it.
+In xml definition file from guest you have to search '''multifunction='on' ''' and remove it. Now, we can prepare base and clone the guest successfully.
 
   <controller type='usb' index='0' model='ich9-uhci1'>
       <master startport='0'/>
