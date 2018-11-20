@@ -1,3 +1,4 @@
-=Additional resources for RAVADA=
+Additional resources for RAVADA
+===============================
 
 More information in [ravada.readthedocs.io](ravada.readthedocs.io)
