@@ -6,5 +6,20 @@
 - https://docs.nvidia.com/grid/latest/grid-vgpu-release-notes-generic-linux-kvm/index.html
 - https://www.linux-kvm.org/images/5/59/02x03-Neo_Jia_and_Kirti_Wankhede-vGPU_on_KVM-A_VFIO_based_Framework.pdf
 - https://www.redhat.com/archives/libvir-list/2016-August/msg00939.html
-- Product: Tesla k20
+
+## Validates Platforms
+
+This release of NVIDIA vGPU software provides support for the following NVIDIA GPUs on Red Hat Enterprise Linux with KVM, running on validated server hardware platforms:
+
+- Tesla M6
+- Tesla M10
+- Tesla M60
+- Tesla P4
+- Tesla P6
+- Tesla P40
+- Tesla P100
+- Since 5.1: Tesla P100 12GB
+
+For a list of validated server platforms, refer to [NVIDIA GRID Certified Servers](http://www.nvidia.com/object/grid-certified-servers.html)
+
 
