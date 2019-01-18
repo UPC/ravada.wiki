@@ -7,7 +7,7 @@
 - https://www.linux-kvm.org/images/5/59/02x03-Neo_Jia_and_Kirti_Wankhede-vGPU_on_KVM-A_VFIO_based_Framework.pdf
 - https://www.redhat.com/archives/libvir-list/2016-August/msg00939.html
 
-## Validates Platforms
+## Validated Platforms
 
 This release of NVIDIA vGPU software provides support for the following NVIDIA GPUs on Red Hat Enterprise Linux with KVM, running on validated server hardware platforms:
 
