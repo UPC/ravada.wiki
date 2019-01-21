@@ -26,6 +26,12 @@ For a list of validated server platforms, refer to [NVIDIA GRID Certified Server
 
 [QEMU/Guest graphics acceleration](https://wiki.archlinux.org/index.php/QEMU/Guest_graphics_acceleration)
 
+# Intel
+
+* kvmgt mode: you can split a recent-ish intel igpu into 16 virtual gpus and assign them with full acceleration in the vms
+
+* https://github.com/intel/gvt-linux/wiki/GVTg_Setup_Guide
+
 # Comments from Telegram group
 
 The best option imho is *virgl* actually, because for one it is completely platform-agnostic for hosts and runs pretty performantly with remote usage available (not sure if trough virt-viewer yet).
