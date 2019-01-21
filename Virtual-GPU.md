@@ -25,3 +25,9 @@ For a list of validated server platforms, refer to [NVIDIA GRID Certified Server
 ## QEMU/Guest graphics acceleration
 
 [QEMU/Guest graphics acceleration](https://wiki.archlinux.org/index.php/QEMU/Guest_graphics_acceleration)
+
+# Comments from Telegram group
+
+The best option imho is *virgl* actually, because for one it is completely platform-agnostic for hosts and runs pretty performantly with remote usage available (not sure if trough virt-viewer yet).
+
+mxgpu, intel kvmgt, whatever nvidia does or vga passtrough all require you to either use looking glass for forwarding or use the output of that card directly so remote is not possible at all unless you remote to the vm itself.
