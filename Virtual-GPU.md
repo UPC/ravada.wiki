@@ -23,3 +23,4 @@ This release of NVIDIA vGPU software provides support for the following NVIDIA G
 For a list of validated server platforms, refer to [NVIDIA GRID Certified Servers](http://www.nvidia.com/object/grid-certified-servers.html)
 
 
+[QEMU/Guest graphics acceleration](https://wiki.archlinux.org/index.php/QEMU/Guest_graphics_acceleration)
