@@ -4,7 +4,7 @@
 * https://github.com/flexVDI/spice-web-client
 * https://github.com/doccaz/spice-web-client
 
-* https://github.com/UPC/ravada/wiki/Spice-HTML5 by Teclib's Alexandre Delaunay ( @orthagh )
+* https://github.com/orthagh/spice-web-client by Teclib's Alexandre Delaunay ( @orthagh )
 
 # Spice HTML5 outside the server
 
