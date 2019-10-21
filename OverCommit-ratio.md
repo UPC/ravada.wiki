@@ -10,6 +10,8 @@ RAM allocation ratio: 1.5:1
 
 The default CPU allocation ratio of 16:1 means that the scheduler allocates up to 16 virtual cores per physical core. For example, if a physical node has 12 cores, the scheduler sees 192 available virtual cores. With typical flavor definitions of 4 virtual cores per instance, this ratio would provide 48 instances on a physical node.
 
+RAM allocation is 1.5 : 1 . That means with 10 free GB of RAM you could run virtual machines up to 15 GB.
+
 This value must be fixed in a configuration file so that it can be modified.
 
 # Calculation Example
