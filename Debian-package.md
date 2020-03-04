@@ -35,8 +35,13 @@ We manage to install the scripts with these:
     exe_file = script/rvd_back`
     gather_files = script
 
+## etc
+
 Now we have to install config and shared files.
 Config files usually go to /etc/, it looks like it is not advised to do so with Perl Modules and I couldn't find a way to do it.
+
+## share
+
 Shared files can be installed with ShareDir. But we have a bunch of dirs to install. Let's try one:
 
     [ShareDir]
