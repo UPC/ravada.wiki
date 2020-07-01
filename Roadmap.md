@@ -26,3 +26,8 @@ These tasks are not planned for a very next release. We are open to suggestions 
 * Snapshot management
 * Debian package
 * RedHat package
+* Review translations
+* GPU support
+* Improve the frontend look and feel
+* Polish the JS API and document
+* Run the tests on non-root
