@@ -20,6 +20,8 @@
 
 # Other tasks
 
+These tasks are not planned for a very next release. We are open to suggestions and votes.
+
 * Continuous Integration
 * Snapshot management
 * Debian package
