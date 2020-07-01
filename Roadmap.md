@@ -31,3 +31,7 @@ These tasks are not planned for a very next release. We are open to suggestions 
 * Improve the frontend look and feel
 * Polish the JS API and document
 * Run the tests on non-root
+
+# Contact
+
+Feeling like helping ? Contact us at ravada@telecos.upc.edu , vote in https://github.com/UPC/Ravada/issues/
