@@ -24,9 +24,9 @@ These tasks are not planned for a very next release. We are open to suggestions 
 
 * Continuous Integration
 * Snapshot management
+* Sparsify virtual machine ( https://ravada.readthedocs.io/en/latest/docs/How_to_make_virtual_machine_sparse.html )
 * Debian package
-* RedHat package
-* Review translations
+* Review translations : move to Wetransfer
 * GPU support
 * Improve the frontend look and feel
 * Polish the JS API and document
