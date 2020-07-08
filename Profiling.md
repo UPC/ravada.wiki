@@ -1,6 +1,6 @@
 # One request
 
-`sudo perl -d:NYTProf bin/rvd_back.pl --no-fork --debug --run-request=1483`
+`sudo PERL5LIB=./lib  perl -d:NYTProf script/rvd_back --no-fork --debug --run-request=728`
 
 # A test
 
