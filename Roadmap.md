@@ -31,6 +31,7 @@ These tasks are not planned for a very next release. We are open to suggestions 
 * Improve the frontend look and feel
 * Polish the JS API and document
 * Run the tests on non-root
+* Set cache mode in KVM disk volumes
 
 # Contact
 
