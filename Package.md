@@ -1,6 +1,6 @@
 We are trying to use dist::zilla as a tool to ease the packaging process.
 
-#Dependencies
+# Dependencies
 
 ## Debian dependencies
 
@@ -22,7 +22,7 @@ Install those with sudo apt install _libpackage-name-perl_
 * libtest-requires-perl
 * libtypes-path-tiny-perl
 
-##CPAN deps
+## CPAN deps
 
 Install those with sudo cpanm _Package::Name_
 
@@ -32,4 +32,4 @@ Install those with sudo cpanm _Package::Name_
 
 # Test
 
-$ sudo dzil test
+`$ sudo dzil test`
