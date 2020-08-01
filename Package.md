@@ -1,7 +1,10 @@
 We are trying to use dist::zilla as a tool to ease the packaging process.
 
-Debian dependencies:
+#Dependencies
 
+## Debian dependencies
+
+Install those with sudo apt install _libpackage-name-perl_
 
 * libdevel-checkbin-perl
 * libfile-chdir-perl
@@ -19,8 +22,14 @@ Debian dependencies:
 * libtest-requires-perl
 * libtypes-path-tiny-perl
 
-CPAN deps:
+##CPAN deps
+
+Install those with sudo cpanm _Package::Name_
 
 * Dist::Zilla::Plugin::CopyFilesFromBuild
 * Pod::Markdown::Github
 * Dist::Zilla::PluginBundle::Git
+
+# Test
+
+$ sudo dzil test
