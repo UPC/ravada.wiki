@@ -9,6 +9,7 @@ Install those with sudo apt install _libpackage-name-perl_
 * libdevel-checkbin-perl
 * libfile-chdir-perl
 * libdist-zilla-plugin-changelogfromgit-perl
+* libdist-zilla-plugin-githubmeta-perl
 * libdist-zilla-plugin-readmefrompod-perl
 * libgit-wrapper-perl
 * libmodule-build-tiny-perl
