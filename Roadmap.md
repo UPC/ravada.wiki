@@ -12,6 +12,7 @@
 
 ## Release 0.11 
 
+* Improve Bookings: extend and reduce reservation date suggested by @jresteban
 * Manage non-virtual remote PCs.
 
 ## Release 0.12
