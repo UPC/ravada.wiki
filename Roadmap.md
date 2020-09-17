@@ -12,7 +12,10 @@
 
 ## Release 0.11 
 
-* Improve Bookings: extend and reduce reservation date suggested by @jresteban
+* Improve Bookings
+    - extend and reduce reservation date suggested by @jresteban
+    - new grant can_book, can_book_all ( would allow to manage all bookings )
+
 * Manage non-virtual remote PCs.
 
 ## Release 0.12
