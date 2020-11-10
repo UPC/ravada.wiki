@@ -3,6 +3,7 @@ See [done roadmap](https://github.com/UPC/ravada/wiki/Roadmap_done) entries
 ## Release 0.11
 
 * Bookings
+* Nested Bases
 
 ## Release 0.12
 
