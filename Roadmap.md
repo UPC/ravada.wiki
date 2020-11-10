@@ -1,14 +1,4 @@
-# Releases Roadmap
-
-## Release 0.9
-
-* Maintenance mode
-* feature settings
-* support Ravada on Ubuntu 20.04
-
-## Release 0.10
-* Clustering Improvements
-* Bugfixes
+See [done roadmap](https://github.com/UPC/ravada/wiki/Roadmap_done) entries
 
 ## Release 0.11
 
