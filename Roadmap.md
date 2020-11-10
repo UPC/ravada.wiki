@@ -11,13 +11,13 @@ See [done roadmap](https://github.com/UPC/ravada/wiki/Roadmap_done) entries
 
 ## Release 0.13
 
-* Improve Bookings
-    - extend and reduce reservation date suggested by @jresteban
-    - new grant can_book, can_book_all ( would allow to manage all bookings )
+* Manage non-virtual remote PCs.
 
 ## Release 0.14
 
-* Manage non-virtual remote PCs.
+* Improve Bookings
+    - extend and reduce reservation date suggested by @jresteban
+    - new grant can_book, can_book_all ( would allow to manage all bookings )
 
 ## Release 0.15
 
