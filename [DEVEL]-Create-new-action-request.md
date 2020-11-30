@@ -14,13 +14,13 @@ A basic request only needs the parameter definition. More demanding request run 
 Define the request in the file lib/Ravada/Request.pm in the `%VALID_ARG` hash.
 Example:
     
-``
     shutdown => { uid => 1
                        , id_domain => 2
                        , name => 2
-                       , timeout => 2, at => 2
-                       , id_vm => 2 }
-``
+                       , timeout => 2
+                       , at => 2
+    }
+
 
 In this example uid is mandatory argument so we tag it with a "1", the other arguments are optional so a "2" is given to them.
 
