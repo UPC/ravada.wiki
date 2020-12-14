@@ -11,7 +11,7 @@ Currently on beta release, coming soon before end of 2020
 Those features are already on development branch, probably released early 2021
 
 * Bookings
-* Settings for nodes and networks
+* Change settings for nodes and networks
 
 ## Release 0.13
 
