@@ -2,36 +2,43 @@ See [done roadmap](https://github.com/UPC/ravada/wiki/Roadmap_done) entries
 
 ## Release 0.11
 
-* Bookings
-* Nested Bases
+Currently on beta release, coming soon before end of 2020
+
+* Nested Bases 
 
 ## Release 0.12
 
-* Display RDP
+Those features are already on development branch, probably released early 2021
+
+* Bookings
+* Settings for nodes and networks
 
 ## Release 0.13
 
-* Manage non-virtual remote PCs.
+* Display Windows RDP
 
 ## Release 0.14
 
-* Improve Bookings
-    - extend and reduce reservation date suggested by @jresteban
-    - new grant can_book, can_book_all ( would allow to manage all bookings )
+* Manage remote PCs
 
 ## Release 0.15
 
-* Disable localhost for virtual provisioning
+* Improve Bookings
+    - extend and reduce reservation date suggested by @jresteban
+    - add permissions to grant users access to the bookings
+
+## Release 0.16
+
+* Docker installation: Disable localhost for virtual provisioning
 
 # Other tasks
 
 These tasks are not planned for a very next release. We are open to suggestions and votes.
 
+* GPU support
 * Continuous Integration
 * Snapshot management
-* Sparsify virtual machine ( https://ravada.readthedocs.io/en/latest/docs/How_to_make_virtual_machine_sparse.html )
 * Debian package
-* GPU support
 * Improve the frontend look and feel
 * Polish the JS API and document
 * Run the tests on non-root
