@@ -43,6 +43,7 @@ These tasks are not planned for a very next release. We are open to suggestions 
 * Polish the JS API and document
 * Run the tests on non-root
 * Set cache mode in KVM disk volumes
+* Packer configuration files for creating VMs ( https://gist.github.com/chrisoldwood/aeec1e6876dadcc407109896d8d8aac7 )
 
 # Contact
 
