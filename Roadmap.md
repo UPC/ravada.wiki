@@ -1,33 +1,39 @@
 See [done roadmap](https://github.com/UPC/ravada/wiki/Roadmap_done) entries
 
+# Just released
+
 ## Release 0.11
 
-Currently on beta release, coming soon before end of 2020
+Last release January 209209
 
-* Nested Bases 
+* Nested Bases
+* Compact
 
-## Release 0.12
+# Next features
 
 Those features are already on development branch, probably released early 2021
 
-* Bookings
-* Change settings for nodes and networks
-
-## Release 0.13
+## Release 1.0
 
 * Display Windows RDP
+* Change settings for nodes and networks
 
-## Release 0.14
+## Release 1.1
+
+* Bookings
+* Single Sign On
+
+## Release 1.2
 
 * Manage remote PCs
 
-## Release 0.15
+## Release 1.3
 
 * Improve Bookings
     - extend and reduce reservation date suggested by @jresteban
     - add permissions to grant users access to the bookings
 
-## Release 0.16
+## Release 1.4
 
 * Docker installation: Disable localhost for virtual provisioning
 
@@ -44,6 +50,7 @@ These tasks are not planned for a very next release. We are open to suggestions 
 * Run the tests on non-root
 * Set cache mode in KVM disk volumes
 * Packer configuration files for creating VMs ( https://gist.github.com/chrisoldwood/aeec1e6876dadcc407109896d8d8aac7 )
+* Frontend: replace AngularJS
 
 # Contact
 
