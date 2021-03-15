@@ -35,5 +35,5 @@ Now stop rvd_back and start it again
 Inside the docker ravada-back launch the process rvd_back. Maybe you have to repeat the drop table
 from previous step.
 
-    $ docker exec -it ravada-back bas
+    $ docker exec -it ravada-back bash
     root@aaa9068c0b51:/ravada# PERL5LIB=./lib/ script/rvd_back
