@@ -17,7 +17,7 @@ Set this line from true to false
 
     autorestart=false
 
-# Restart rvd_back
+# Restart docker ravda-back
 
 Now stop rvd_back and start it again
 
@@ -31,6 +31,9 @@ Now stop rvd_back and start it again
     mysql> drop table grant_types;
 
 # Start rvd_back
+
+Inside the docker ravada-back launch the process rvd_back. Maybe you have to repeat the drop table
+from previous step.
 
     $ docker exec -it ravada-back bas
     root@aaa9068c0b51:/ravada# PERL5LIB=./lib/ script/rvd_back
