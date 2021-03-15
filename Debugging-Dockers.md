@@ -17,5 +17,20 @@ Set this line from true to false
 
     autorestart=false
 
+# Restart rvd_back
 
+Now stop rvd_back and start it again
 
+    $ docker stop ravada-back
+    $ docker start ravada-back
+
+# Remove table you want to debug
+
+    docker exec -it ravada-mysql bash
+    root@ded8ba9a561d:/# mysql -u rvd_user -p ravada
+    mysql> drop table grant_types;
+
+# Start rvd_back
+
+    $ docker exec -it ravada-back bas
+    root@aaa9068c0b51:/ravada# PERL5LIB=./lib/ script/rvd_back
