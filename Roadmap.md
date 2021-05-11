@@ -52,6 +52,7 @@ These tasks are not planned for a very next release. We are open to suggestions 
 * Packer configuration files for creating VMs ( https://gist.github.com/chrisoldwood/aeec1e6876dadcc407109896d8d8aac7 )
 * Frontend: replace AngularJS
 * Suspend Inactive [[Suspend]]
+* Polish start/stop clone screen: make it more intuitive and usable
 
 # Contact
 
