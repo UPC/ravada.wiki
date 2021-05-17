@@ -49,3 +49,9 @@ Install it typing:
 Run this to install the latest mojo:
 
 `sudo dpkg -i libmojolicious-perl_9.17-1_all.deb`
+
+# What release do I have now ?
+
+If you loose track of the package you have installed you can check it with:
+
+```dpkg -l libmojolicious-perl```
