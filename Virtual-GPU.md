@@ -37,3 +37,9 @@ For a list of validated server platforms, refer to [NVIDIA GRID Certified Server
 The best option imho is *virgl* actually, because for one it is completely platform-agnostic for hosts and runs pretty performantly with remote usage available (not sure if trough virt-viewer yet).
 
 mxgpu, intel kvmgt, whatever nvidia does or vga passtrough all require you to either use looking glass for forwarding or use the output of that card directly so remote is not possible at all unless you remote to the vm itself.
+
+# Passthrough
+
+* https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/virtualization_deployment_and_administration_guide/sect-device-gpu
+
+* https://wiki.archlinux.org/title/PCI_passthrough_via_OVMF
