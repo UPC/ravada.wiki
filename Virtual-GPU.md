@@ -38,6 +38,10 @@ The best option imho is *virgl* actually, because for one it is completely platf
 
 mxgpu, intel kvmgt, whatever nvidia does or vga passtrough all require you to either use looking glass for forwarding or use the output of that card directly so remote is not possible at all unless you remote to the vm itself.
 
+# GPU passthrough with SPICE
+
+https://jugulaire.github.io/GPU-passthrough-KVM-QEMU/
+
 # Passthrough
 
 * https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/virtualization_deployment_and_administration_guide/sect-device-gpu
