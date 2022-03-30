@@ -91,6 +91,7 @@ These tasks are not planned for a very next release. We are open to suggestions 
 * Suspend Inactive [[Suspend]]
 * Polish start/stop clone screen: make it more intuitive and usable
 * Manage remote PCs
+* Enable VLAN in the KVM domains. We could use Open Virtual Switch (OVS). Here is an interesting article about it: http://blog.scottlowe.org/2012/11/07/using-vlans-with-ovs-and-libvirt/
 
 # Contact
 
