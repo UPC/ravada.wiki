@@ -73,17 +73,13 @@ Experimental features already in beta release. Need more documentation and testi
 
 These tasks are not planned for a very next release. We are open to suggestions and votes.
 
-* GPU support
 * Continuous Integration
 * Snapshot management
 * Debian package
 * Improve the frontend look and feel
 * Polish the JS API and document
-* Run the tests on non-root
 * Set cache mode in KVM disk volumes
 * Packer configuration files for creating VMs ( https://gist.github.com/chrisoldwood/aeec1e6876dadcc407109896d8d8aac7 )
-* Frontend: replace AngularJS
-* Suspend Inactive [[Suspend]]
 * Polish start/stop clone screen: make it more intuitive and usable
 * Manage remote PCs
 * Enable VLAN in the KVM domains. We could use Open Virtual Switch (OVS). Here is an interesting article about it: http://blog.scottlowe.org/2012/11/07/using-vlans-with-ovs-and-libvirt/
