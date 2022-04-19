@@ -52,25 +52,20 @@ Experimental features already in beta release. Need more documentation and testi
 * Bookings
 * Single Sign On
 
-## Release 1.3
+## Release 2.0
 
 * GPU Passthrough
 
-## Release 1.4
+## Release 2.1
 
 * GPU Mediated Devices
 
 ## Release 1.5
 
-* Improve Bookings
-    - extend and reduce reservation date suggested by @jresteban
-    - add permissions to grant users access to the bookings
 
-## Release 1.6
 
-* Docker installation: Disable localhost for virtual provisioning
 
-## Release 2.0
+## Release 3.0
 
 * Refactored frontend with VUE
 
@@ -94,6 +89,12 @@ These tasks are not planned for a very next release. We are open to suggestions 
 * Enable VLAN in the KVM domains. We could use Open Virtual Switch (OVS). Here is an interesting article about it: http://blog.scottlowe.org/2012/11/07/using-vlans-with-ovs-and-libvirt/
 * Bootstrap theme
 * Running Mac OS X on QEMU/KVM https://github.com/kholia/OSX-KVM
+* Enable Base VM supoort on Child Node Only [issue #1741](https://github.com/UPC/ravada/issues/1741)
+* Docker installation: Disable localhost for virtual provisioning
+* Improve Bookings
+    - extend and reduce reservation date suggested by @jresteban
+    - add permissions to grant users access to the bookings
+
 
 # Contact
 
