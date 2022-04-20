@@ -1,56 +1,6 @@
 See [done roadmap](https://github.com/UPC/ravada/wiki/Roadmap_done) entries
 
-# Just released
-
-## Release 0.11
-
-January 2021 stable release
-
-* Nested Bases
-* Compact Virtual Machine Disk Volumes
-* Polished frontend action buttons
-
-## Release 0.11.2
-
-* Basque Euskara translation
-* Configurable Debug setting
-* Loading icon
-* Migrate machine on demand
-
-## Release 0.11.4
-
-* Bugfixes
-
-## Release 1.0
-
-Stable release
-
-* New artwork
-* Frontend Bugfixes
-
-## Release 1.0.1
-
-* Scheduled start and stop clones
-* Updated Chinese translation
-* Small changes to Portuguese translation
-
 # Next features
-
-Those features are already on development branch, probably released mid 2021
-
-## Release 1.1
-
-Currently in Beta:
-
-* Display Windows RDP
-* Change settings for nodes and networks
-
-## Release 1.2
-
-Experimental features already in beta release. Need more documentation and testing.
-
-* Bookings
-* Single Sign On
 
 ## Release 2.0
 
@@ -59,11 +9,6 @@ Experimental features already in beta release. Need more documentation and testi
 ## Release 2.1
 
 * GPU Mediated Devices
-
-## Release 1.5
-
-
-
 
 ## Release 3.0
 
