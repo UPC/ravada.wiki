@@ -5,6 +5,6 @@ New feature to create SQL based groups. Currently groups depend of an external L
 - Upload a file with group members
 - API for batch managing group members
 
-# Backend
+# Groups features
 - Booking restrictions
-- Access by group
+- Access to Virtual Machine ( Base )
