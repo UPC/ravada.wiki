@@ -2,11 +2,15 @@ See [done roadmap](https://github.com/UPC/ravada/wiki/Roadmap_done) entries
 
 # Next features
 
-## Release 2.0
+## Release 2.2
 
-* GPU Passthrough
+* Users and Groups ( without LDAP )
 
-## Release 2.1
+## Release 2.3
+
+* Network management
+
+## Release 3.0
 
 * GPU Mediated Devices
 
