@@ -53,3 +53,11 @@ Stable release
 
 * Bookings
 * Single Sign On
+
+## Release 2.0
+
+* GPU Passthrough
+
+## Release 2.1
+
+* Storage management
