@@ -4,11 +4,17 @@ See [done roadmap](https://github.com/UPC/ravada/wiki/Roadmap_done) entries
 
 ## Release 2.3
 
-* Users and Groups ( without LDAP )
-* Virtual Machines Bundles
-* Host Devices in nodes
-* Time Zone Management
+* Users and Groups ( without LDAP ) [feat/sql_groups]
+* Host Devices in nodes [#2035]
+* Clock Offset Management [#2033]
 
+## Release 2.4
+
+* Virtual Machines Bundles
+
+## Release 2.5
+
+* VFIO auto configuration
 
 ## Release 3.0
 
