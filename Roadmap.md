@@ -2,17 +2,12 @@ See [done roadmap](https://github.com/UPC/ravada/wiki/Roadmap_done) entries
 
 # Next features
 
-## Release 2.2
-
-* Users and Groups ( without LDAP )
-
 ## Release 2.3
 
-* Network management
+* Users and Groups ( without LDAP )
+* Virtual Machines Bundles
+* Host Devices in nodes
 
-## Release 3.0
-
-* GPU Mediated Devices
 
 ## Release 3.0
 
@@ -27,14 +22,13 @@ These tasks are not planned for a very next release. We are open to suggestions 
 * Debian package
 * Improve the frontend look and feel
 * Polish the JS API and document
-* Set cache mode in KVM disk volumes
 * Packer configuration files for creating VMs ( https://gist.github.com/chrisoldwood/aeec1e6876dadcc407109896d8d8aac7 )
 * Polish start/stop clone screen: make it more intuitive and usable
 * Manage remote PCs
 * Enable VLAN in the KVM domains. We could use Open Virtual Switch (OVS). Here is an interesting article about it: http://blog.scottlowe.org/2012/11/07/using-vlans-with-ovs-and-libvirt/
 * Bootstrap theme
 * Running Mac OS X on QEMU/KVM https://github.com/kholia/OSX-KVM
-* Enable Base VM supoort on Child Node Only [issue #1741](https://github.com/UPC/ravada/issues/1741)
+* Enable Base VM support on Child Node Only [issue #1741](https://github.com/UPC/ravada/issues/1741)
 * Docker installation: Disable localhost for virtual provisioning
 * Improve Bookings
     - extend and reduce reservation date suggested by @jresteban
