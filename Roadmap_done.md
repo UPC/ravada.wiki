@@ -61,3 +61,8 @@ Stable release
 ## Release 2.1
 
 * Storage management
+
+## Release 2.2
+
+* Network management
+* GPU Mediated Devices
