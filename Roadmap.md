@@ -7,6 +7,7 @@ See [done roadmap](https://github.com/UPC/ravada/wiki/Roadmap_done) entries
 * Users and Groups ( without LDAP )
 * Virtual Machines Bundles
 * Host Devices in nodes
+* Time Zone Management
 
 
 ## Release 3.0
@@ -17,6 +18,8 @@ See [done roadmap](https://github.com/UPC/ravada/wiki/Roadmap_done) entries
 
 These tasks are not planned for a very next release. We are open to suggestions and votes.
 
+* HTML Console ( SPICE, VNC or other )
+* RDP config file downloadable like .vv for SPICE
 * Continuous Integration
 * Snapshot management
 * Debian package
