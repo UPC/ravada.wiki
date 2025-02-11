@@ -10,6 +10,7 @@ See [done roadmap](https://github.com/UPC/ravada/wiki/Roadmap_done) entries
 
 ## Release 2.4
 
+* Independent Nodes support
 * Virtual Machines Bundles
 
 ## Release 2.5
