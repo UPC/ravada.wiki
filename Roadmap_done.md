@@ -66,3 +66,9 @@ Stable release
 
 * Network management
 * GPU Mediated Devices
+
+## Release 2.3
+
+* Users and Groups ( without LDAP ) [feat/sql_groups]
+* Host Devices in nodes [#2035]
+* Clock Offset Management [#2033]
